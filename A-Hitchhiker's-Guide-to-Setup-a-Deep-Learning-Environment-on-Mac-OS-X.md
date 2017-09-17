@@ -99,21 +99,6 @@ $ source .venv/py3/bin/activate   # Goes ahead and activates the Virtual Environ
 (py3) $ pip install -r requirements-dev.txt
 ```
 
-#### Dependency Requirements for Development
-<p align="justify">
-<a href="https://github.com/achillesrasquinha/candis.git">candis</a> comes with out-of-the-box precompiled JavaScript and CSS files. However if you're interested in building one yourself, you'd then require <a href="https://nodejs.org">Node.js</a> and <a href="http://sass-lang.com">SASS</a> as additional dependencies.
-</p>
-
-* Install Node.js (Using Homebrew) <br/> (Comes with `npm` - Node's Package Manager installed).
-```console
-$ brew install node
-```
-
-* Install SASS (as a Ruby Gem)
-```console
-$ gem install sass
-```
-
 ### Tried and Tested
 <p align="justify">
 <b>NOTE:</b> If you're attempting to revise this page after successfully installing, kindly add the required details in the following format only.
