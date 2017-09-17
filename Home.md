@@ -1,2 +1,4 @@
 ### Setup
-* [A Hitchhiker's Guide to Setup a Deep Learning Environment on Mac OS X]()
+* [A Hitchhiker's Guide to Setup a Deep Learning Environment on Mac OS X](https://github.com/achillesrasquinha/Practical-Deep-Learning/wiki/A-Hitchhiker's-Guide-to-Setup-a-Deep-Learning-Environment-on-Mac-OS-X)
+* [A Hitchhiker's Guide to Setup a Deep Learning Environment on Linux OS](https://github.com/achillesrasquinha/Practical-Deep-Learning/wiki/A-Hitchhiker's-Guide-to-Setup-a-Deep-Learning-Environment-on-Linux-OS) (Contributors Wanted)
+* [A Hitchhiker's Guide to Setup a Deep Learning Environment on Windows OS](https://github.com/achillesrasquinha/Practical-Deep-Learning/wiki/A-Hitchhiker's-Guide-to-Setup-a-Deep-Learning-Environment-on-Windows-OS) (Contributors Wanted)
