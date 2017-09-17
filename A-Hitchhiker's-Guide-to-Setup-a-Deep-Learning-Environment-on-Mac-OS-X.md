@@ -4,7 +4,7 @@
 To the best of my knowledge, this will be the only page you'd ever require to setup a Deep Learning environment right from scratch. This script also believes to be a foolproof setup to have a Deep Learning environment setup on your system. <b>In case if you run into some problems, feel free to raise an issue <a href="https://github.com/achillesrasquinha/Practical-Deep-Learning/issues">here</a></b>.
 </p>
 <p align="justify">
-<b>NOTE:</b> To see if your Mac OS X version has been tested for the following script, check <a href="#tried-and-tested">here</a>. You're free to revise this page in order to add your Mac OS X version if you're successful with this script too (<em>psst</em>, helps others).
+<b>NOTE:</b> To see if your Mac OS X version has been tested, check <a href="#tried-and-tested">here</a>. You're free to revise this page in order to add your Mac OS X version if you're successful with this script too (<em>psst</em>, helps others).
 </p>
 
 ### Installation
